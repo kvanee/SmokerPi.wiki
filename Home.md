@@ -53,5 +53,6 @@ This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md
 TODO:
 
 ## PCB Design
+[[https://github.com/kvanee/SmokerPi/blob/master/PCB_SmokerPiHatPCB_20190525190314.png|alt=octocat]]
 https://easyeda.com/kelly.vanee/smokerpihat
 
