@@ -18,6 +18,7 @@ Nodejs - Use [this](https://github.com/sdesalas/node-pi-zero) to update nodejs o
 
 Smoker thermometer: https://www.adafruit.com/product/3290 
 Meat thermometer: https://www.auberins.com/index.php?main_page=product_info&cPath=20_15&products_id=285
+
 2xThermometer Amplifier: https://www.adafruit.com/product/3328
 5v relay to control the fan/blower: https://smile.amazon.com/gp/product/B00VRUAHLE/ref=oh_aui_search_detailpage?ie=UTF8&psc=1
 
