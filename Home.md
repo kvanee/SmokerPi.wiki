@@ -16,8 +16,9 @@ Raspberry Pi with Raspbian
 
 Nodejs - Use [this](https://github.com/sdesalas/node-pi-zero) to update nodejs on the Pi Zero W.
 
-A thermometer or two: https://www.adafruit.com/product/3290 
-Thermometer Amplifier: https://www.adafruit.com/product/3328
+Smoker thermometer: https://www.adafruit.com/product/3290 
+Meat thermometer: https://www.auberins.com/index.php?main_page=product_info&cPath=20_15&products_id=285
+2xThermometer Amplifier: https://www.adafruit.com/product/3328
 5v relay to control the fan/blower: https://smile.amazon.com/gp/product/B00VRUAHLE/ref=oh_aui_search_detailpage?ie=UTF8&psc=1
 
 ### Installing
@@ -37,20 +38,17 @@ sudo node app.js
 * [RaspberryPi](https://www.raspberrypi.org/) - Hardware
 * [NodeJS](https://nodejs.org/en/) - JS Runtime
 * [Express](https://expressjs.com/) - Web Framework
-* [Express](https://expressjs.com/) - Web Framework
+* [Socket.io](https://socket.io/) - 'Real time engine'
 
 ## Authors
 
 * **Kelly Vanee** - *Initial work* 
 
-See also the list of [contributors](https://github.com/your/project/contributors) who participated in this project.
+See also the list of [contributors](https://github.com/kvanee/SmokerPi/graphs/contributors) who participated in this project.
 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details
-
-## Acknowledgments
-TODO:
 
 ## PCB Design
 [[https://github.com/kvanee/SmokerPi/blob/master/PCB_SmokerPiHatPCB_20190525190314.png|alt=PCBTop]]
