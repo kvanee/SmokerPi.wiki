@@ -6,6 +6,7 @@ Current version with PCB hat and 3D printed case
 ![hardware_image_1](https://i.ibb.co/jLL805p/20230326-192521.jpg)
 
 Prototype
+
 ![hardware_image_1](https://preview.ibb.co/fOBqrx/20180429_170052.jpg)
 
 ## Getting Started
