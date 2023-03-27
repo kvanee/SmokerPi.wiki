@@ -2,8 +2,13 @@
 
 A Nodejs web application intended to be run on a raspberry pi (I'm using the zero W) used to control the temperature of a BBQ smoker by toggling a blower. 
 
+Prototype
 ![hardware_image_1](https://preview.ibb.co/fOBqrx/20180429_170052.jpg)
 ![hardware_image_1](https://preview.ibb.co/kekfPH/20180429_170134.jpg)
+
+PCB version
+![hardware_image_1](https://ibb.co/cNNyfvm)
+
 
 
 ## Getting Started
